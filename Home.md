@@ -7,12 +7,12 @@ This page is intent to help you guys to find more information about using calaba
 
 [Calabash Github Repository](http://calaba.sh/)
 
-1. Behavior-Driven Development
-2. Calabash at a Glance
-3. Installing Calabash
-4. Writing Test
-5. Running Test
-6. Customization in Calabash 
+1. [Behavior-Driven Development](https://github.com/panjigautama/calabashing/wiki/behavior-driven-development)
+2. [Calabash at a Glance](https://github.com/panjigautama/calabashing/wiki/calabash-at-a-glance)
+3. [Installing Calabash](https://github.com/panjigautama/calabashing/wiki/installing-calabash)
+4. [Writing Test](writing test)
+5. [Running Test](https://github.com/panjigautama/calabashing/wiki/running-test)
+6. [Customization in Calabash](https://github.com/panjigautama/calabashing/wiki/customization-in-calabash)
 
 ##### Overview
 ---

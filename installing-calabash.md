@@ -25,7 +25,7 @@ Install `calabash-android` by running
 To get started with calabash it might be a good idea to run 
 
 ```
-calabash-android gen. 
+calabash-android gen
 ```
 
 It will create a Cucumber skeleton in the current folder like this:
